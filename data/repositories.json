@@ -1,10 +1,17 @@
 {
   "source": "https://github.com/alaface?tab=repositories",
-  "updated": "2026-12-18T13:03:08+00:00",
+  "updated": "2026-12-19T12:34:01+00:00",
   "items": [
     {
       "name": "alaface.github.io",
       "url": "https://github.com/alaface/alaface.github.io",
+      "description": "",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "annacatalog",
+      "url": "https://github.com/alaface/annacatalog",
       "description": "",
       "fork": false,
       "archived": false
